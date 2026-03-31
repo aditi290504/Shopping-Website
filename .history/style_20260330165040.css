@@ -1,0 +1,79 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #212121;
+    color: #ececec;
+}
+.navbar{
+    display: flex;
+    padding: 1rem;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    border-bottom: 1px solid #ececec ;
+}
+.links{
+    display: flex;
+    gap: 20px;
+    /* padding: 20px; */
+    
+}
+.navbar a{
+    text-decoration: none;
+    color: #ececec;
+}
+.navbar a:hover {
+    color: #ff9800;
+}
+
+
+.content{
+    display: flex;
+    width: 100%;
+    height: 80%;
+    /* padding: 1rem; */
+}
+.left_content{
+    width: 50%;
+    padding: 1rem;
+}
+
+.product_container{
+   
+    display: flex;
+    padding: 10px;
+    gap: 20px;
+    
+}
+.card{
+    width: 500px;
+    background-color: white;
+    border-radius: 12px ;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    color: black;
+}
+.card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.card_content p{
+    color: gray;
+}
+.card_content button{
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    background-color: #ff9800;
+    color:white;
+    cursor: pointer;
+}
+.card-content button:hover {
+    background-color: #7d4d06;
+}
+
+.cart_details{
+    wi
+}

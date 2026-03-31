@@ -1,0 +1,21 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #212121;
+    color: #ececec;
+}
+.navbar{
+    display: flex;
+    padding: 1rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.links{
+    display: flex;
+    gap: 20px;
+    color: #000;
+}
+.navbar a{
+    text-decoration: none;
+    
+}

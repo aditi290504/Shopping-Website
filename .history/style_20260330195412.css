@@ -1,0 +1,162 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #212121;
+    color: #ececec;
+    font-family: Arial, sans-serif;
+}
+.navbar{
+    display: flex;
+    padding: 1rem;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    border-bottom: 1px solid #ececec ;
+}
+.links{
+    display: flex;
+    gap: 20px;
+    /* padding: 20px; */
+    
+}
+.navbar a{
+    text-decoration: none;
+    color: #ececec;
+}
+.navbar a:hover {
+    color: #ff9800;
+}
+
+
+.content{
+    display: flex;
+    width: 100%;
+    height: 80%;
+    /* padding: 1rem; */
+}
+.left_content{
+    width: 50%;
+    padding: 1rem;
+}
+
+.product_container{
+   
+    display: flex;
+    padding: 10px;
+    gap: 20px;
+    
+}
+.card{
+    width: 500px;
+    background-color: white;
+    border-radius: 12px ;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    color: black;
+}
+.card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.card_content p{
+    color: gray;
+}
+.card_content button{
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    background-color: #ff9800;
+    color:white;
+    cursor: pointer;
+}
+.card-content button:hover {
+    background-color: #7d4d06;
+}
+
+
+/* CONTACT CONTAINER */
+.contact_container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+}
+
+/* FORM CARD */
+.contact_form {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+/* TITLE */
+.contact_form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* LABELS */
+.contact_form label {
+  margin-top: 10px;
+  font-weight: bold;
+  color: black;
+}
+
+/* INPUTS */
+.contact_form input,
+.contact_form textarea {
+  margin-top: 5px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* TEXTAREA */
+.contact_form textarea {
+  resize: none;
+  height: 80px;
+}
+
+/* BUTTON */
+.contact_form button {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* BUTTON HOVER */
+.contact_form button:hover {
+  background-color: #333;
+}
+
+.cart_Element{
+    width: 50vh;
+    background-color: white;
+    border-radius: 12px ;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    color: black;
+    display: flex;
+    ju
+
+}
+
+.cartItems{
+    padding: 10px;
+}
+
+.cart_btn{
+    background-color: #ff9800;
+}

@@ -1,0 +1,27 @@
+let formData = document.querySelector(".contact_form");
+
+formData.addEventListener("submit" ,function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("Name").value;
+    const email = document.getElementById("email").value;
+    const number = document.getElementById("contact").value;
+    const msg = document.getElementById("message").value;
+
+    let response = document.querySelector(".error-msg");
+
+    if (!response) {
+        response = document.createElement("p");
+        response.classList.add("error-msg");
+        formData.appendChild(response);
+    }
+
+    if(name === "" || email === "" || number === ""){
+        response.innerText = "Enter valid data";
+        response.style.color = "red";
+        return;
+    }
+
+    response.innerText = ""; // clear error if valid
+    console.log(name, email, number, msg);
+})
